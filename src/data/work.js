@@ -520,15 +520,6 @@ export const WORK = [
     note: "Vertical UGC ad, 9:16.",
   },
   {
-    id: "th-aspire4more",
-    category: "Talking Heads",
-    title: "Aspire4More: Putting off your taxes?",
-    video: "/work/th-aspire4more.mp4",
-    poster: "/work/th-aspire4more.jpg",
-    role: "Real talking-head ad: headline hook, captions with highlighted words and angle changes.",
-    note: "Vertical ad, 4:5.",
-  },
-  {
     id: "mg-lezat-review",
     category: "Motion Graphics Ads",
     title: "LEZAT: Customer review ad",
