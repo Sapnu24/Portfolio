@@ -519,13 +519,4 @@ export const WORK = [
     role: "Brand bug, word-synced captions, price call-out and an offer end card.",
     note: "Vertical UGC ad, 9:16.",
   },
-  {
-    id: "mg-lezat-review",
-    category: "Motion Graphics Ads",
-    title: "LEZAT: Customer review ad",
-    video: "/work/mg-lezat-review.mp4",
-    poster: "/work/mg-lezat-review.jpg",
-    role: "Product photos cut around a customer review, with the brand name held on top.",
-    note: "Short ad, 9:16.",
-  },
 ];
